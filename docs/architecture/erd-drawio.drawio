@@ -1,0 +1,25 @@
+<mxfile host="drawio-plugin" modified="2026-12-15T12:43:39.073Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" etag="SiKqjHtHf-eTjgvJa2aG" version="22.1.22" type="embed">
+  <diagram id="23iRSUPoRavnBvh4doch" name="erd-drawio">
+    <mxGraphModel dx="1003" dy="342" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="ERD - MovieTracker database" style="text;html=1;align=left;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="190" y="10" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="movie" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F0FE;strokeColor=#000000;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="50" width="320" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="PK  id        BIGINT AUTO_GENERATED&lt;br&gt;     title     VARCHAR(255) NOT NULL&lt;br&gt;     status    VARCHAR(20)  NOT NULL&lt;br&gt;                (WATCHED | TO_WATCH)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;align=left;verticalAlign=top;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="120" y="84" width="320" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="The application has a single table; no relations are needed." style="text;html=1;align=left;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="120" y="225" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="status is stored as text (JPA @Enumerated(EnumType.STRING))." style="text;html=1;align=left;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="120" y="250" width="400" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

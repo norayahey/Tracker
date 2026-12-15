@@ -1,0 +1,148 @@
+<mxfile host="drawio-plugin" modified="2026-12-15T13:11:38.584Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" version="22.1.22" etag="iVdut1duX6m88bYtrbC0" type="embed">
+  <diagram name="sequence-diagram" id="0">
+    <mxGraphModel dx="1003" dy="343" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="640" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Sequence Diagram - Change viewing status" style="text;html=1;align=left;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="380" y="8" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Client&lt;br&gt;(Postman)" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="35" y="40" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="86" as="sourcePoint" />
+            <mxPoint x="100" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" value="MovieController" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="255" y="40" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="86" as="sourcePoint" />
+            <mxPoint x="320" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" value="MovieService" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="475" y="40" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="86" as="sourcePoint" />
+            <mxPoint x="540" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" value="MovieRepository" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="695" y="40" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="86" as="sourcePoint" />
+            <mxPoint x="760" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="&lt;strong&gt;H2 Database&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="915" y="40" width="130" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="86" as="sourcePoint" />
+            <mxPoint x="980" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" value="PATCH /api/movies/{id}/status" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="120" as="sourcePoint" />
+            <mxPoint x="320" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" value="changeStatus(id, status)" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="160" as="sourcePoint" />
+            <mxPoint x="540" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" value="findById(id)" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="200" as="sourcePoint" />
+            <mxPoint x="760" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" value="SELECT * FROM movie WHERE id" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="240" as="sourcePoint" />
+            <mxPoint x="980" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" value="movie row" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="280" as="sourcePoint" />
+            <mxPoint x="760" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="Optional&lt;Movie&gt;" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="320" as="sourcePoint" />
+            <mxPoint x="540" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" value="" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="360" as="sourcePoint" />
+            <mxPoint x="590" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" value="" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="360" as="sourcePoint" />
+            <mxPoint x="590" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="382" as="sourcePoint" />
+            <mxPoint x="540" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="movie.setStatus(status)" style="text;html=1;align=left;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="598" y="362" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="save(movie)" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="394" as="sourcePoint" />
+            <mxPoint x="760" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" value="UPDATE movie SET status" style="html=1;fontColor=default;labelBackgroundColor=none;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="434" as="sourcePoint" />
+            <mxPoint x="980" y="434" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="OK" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="474" as="sourcePoint" />
+            <mxPoint x="760" y="474" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" value="updated Movie" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=block;endFill=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="514" as="sourcePoint" />
+            <mxPoint x="320" y="514" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="200 OK + JSON" style="html=1;fontColor=default;labelBackgroundColor=none;dashed=1;endArrow=block;endFill=1;fillColor=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="554" as="sourcePoint" />
+            <mxPoint x="100" y="554" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28" value="If no movie exists for the id: MovieNotFoundException -&gt; 404 Not Found {&quot;error&quot;: ...}" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="110" y="590" width="880" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
