@@ -179,7 +179,7 @@ A fejlesztés során a backend tesztfuttatása sikeres volt. A kézi integráci�
 ## Fejlesztők
 
 - **Mikó Sándor** – frontend fejlesztés, frontend–backend integráció és integrációs tesztelés.
-- **[Csapattárs neve]** – backend fejlesztés, adatbázis és REST API.
+- **Bodor Nóra** – backend fejlesztés, adatbázis és REST API.
 
 **Intézmény:** Nyíregyházi Egyetem  
 **Projekt:** egyetemi beadandó, 2026
