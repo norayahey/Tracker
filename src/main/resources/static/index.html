@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <!--Mikó Sándor Neptun kód: JI0X00-->
+    <meta charset="UTF-8">
+    <meta name="author" content="Mikó Sándor">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieTracker – Filmnyilvántartó</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/movies.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>MovieTracker</h1>
+            <p>Személyes filmnyilvántartó</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Statisztikák -->
+        <section class="statistics">
+
+            <article class="stat-card total">
+                <h2>Összes film</h2>
+                <span id="total-count">0</span>
+            </article>
+
+            <article class="stat-card watched">
+                <h2>Megnézett</h2>
+                <span id="watched-count">0</span>
+            </article>
+
+            <article class="stat-card to-watch">
+                <h2>Megnézendő</h2>
+                <span id="to-watch-count">0</span>
+            </article>
+
+        </section>
+
+        <!-- Új film hozzáadása -->
+        <section class="panel">
+            <h2>Új film hozzáadása</h2>
+
+            <form id="movie-form">
+                <label for="movie-title">Film címe</label>
+
+                <div class="form-row">
+                    <input
+                        type="text"
+                        id="movie-title"
+                        placeholder="Add meg a film címét..."
+                        maxlength="255"
+                        required
+                    >
+
+                    <button type="submit" class="btn btn-primary">
+                        + Hozzáadás
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Visszajelzések -->
+        <div id="message" role="status" aria-live="polite" hidden></div>
+
+        <!-- Filmek listája -->
+        <section class="panel">
+            <h2>Filmek listája</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Film címe</th>
+                            <th>Állapot</th>
+                            <th>Műveletek</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="movie-list">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="empty-message" hidden>
+                Még nincsenek filmek a listában.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Film módosítása -->
+    <dialog id="edit-dialog">
+        <form id="edit-form">
+
+            <h2>Film módosítása</h2>
+
+            <label for="edit-title">Film címe</label>
+
+            <input
+                type="text"
+                id="edit-title"
+                maxlength="255"
+                required
+            >
+
+            <div class="dialog-actions">
+                <button type="button" id="cancel-edit" class="btn btn-secondary">
+                    Mégse
+                </button>
+
+                <button type="submit" class="btn btn-primary">
+                    Mentés
+                </button>
+            </div>
+
+        </form>
+    </dialog>
+
+    <footer>
+        <p>MovieTracker &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
